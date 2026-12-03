@@ -1,0 +1,9 @@
+[
+ {"title": "Checkout API returns 500", "body": "POST /orders endpoint fails with 500 for some carts."},
+ {"title": "Site down for all users", "body": "Outage since 9am, server not responding."},
+ {"title": "Login screen layout broken on mobile", "body": "The button overlaps the form on small phones."},
+ {"title": "Search is slow sometimes", "body": "The api takes 4 seconds now and then."},
+ {"title": "Checkout API returns 500", "body": "POST /orders  endpoint fails with 500 for some carts."},
+ {"title": "Wording on the about page", "body": "Typo: 'recieve' should be 'receive'."},
+ {"title": "Weird feeling about the app", "body": "Something seems off but I can't say what."}
+]

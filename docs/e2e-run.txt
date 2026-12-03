@@ -1,0 +1,69 @@
+no key -> 401
+--- first sync
+[
+ {
+  "report": "Checkout API returns 500",
+  "result": "created API-1",
+  "priority": 2
+ },
+ {
+  "report": "Site down for all users",
+  "result": "created OPS-2",
+  "priority": 1
+ },
+ {
+  "report": "Login screen layout broken on mobile",
+  "result": "created WEB-3",
+  "priority": 2
+ },
+ {
+  "report": "Search is slow sometimes",
+  "result": "created API-4",
+  "priority": 3
+ },
+ {
+  "report": "Checkout API returns 500",
+  "result": "duplicate of API-1"
+ },
+ {
+  "report": "Wording on the about page",
+  "result": "created WEB-5",
+  "priority": 4
+ },
+ {
+  "report": "Weird feeling about the app",
+  "result": "held: no team matched, needs a person"
+ }
+]
+--- second sync (same reports)
+[
+ {
+  "report": "Checkout API returns 500",
+  "result": "duplicate of API-1"
+ },
+ {
+  "report": "Site down for all users",
+  "result": "duplicate of OPS-2"
+ },
+ {
+  "report": "Login screen layout broken on mobile",
+  "result": "duplicate of WEB-3"
+ },
+ {
+  "report": "Search is slow sometimes",
+  "result": "duplicate of API-4"
+ },
+ {
+  "report": "Checkout API returns 500",
+  "result": "duplicate of API-1"
+ },
+ {
+  "report": "Wording on the about page",
+  "result": "duplicate of WEB-5"
+ },
+ {
+  "report": "Weird feeling about the app",
+  "result": "held: no team matched, needs a person"
+ }
+]
+LINEAR SYNC OK: created 5 dup 1 held 1; rerun created 0

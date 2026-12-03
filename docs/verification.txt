@@ -1,0 +1,6 @@
+$ PY=/workspace/nextwork-portfolio/.venv/bin/python PORT=5293 sh tests/e2e.sh > /tmp/linear-e2e.txt 2>&1; tail -1 /tmp/linear-e2e.txt; grep 'LINEAR SYNC OK' /tmp/linear-e2e.txt > /dev/null && echo LINEAR OK
+
+LINEAR SYNC OK: created 5 dup 1 held 1; rerun created 0
+LINEAR OK
+
+[exit code 0]
